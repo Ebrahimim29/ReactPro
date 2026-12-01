@@ -1,3 +1,4 @@
+import { Link, Outlet } from "react-router";
 import { useFetchData } from "./fetchData";
 
 const Users = () => {
@@ -14,6 +15,10 @@ const Users = () => {
 
     return (
         <div className="max-w-3xl mx-auto p-6">
+            <Link to="/users/add-user" className={`p-2 rounded !no-underline bg-amber-700 text-white`}>
+                افزودن کاربر
+            </Link>
+            <Outlet/>
             <h2 className="text-2xl font-bold text-gray-800 mb-6 text-center">لیست کاربران</h2>
             <ul className="bg-gray-500 rounded-xl shadow-md divide-y divide-amber-500">
                 {data.map((user)=>(

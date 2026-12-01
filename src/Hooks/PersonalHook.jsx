@@ -2,6 +2,7 @@
 import Users from "./Users";
 import Posts from "./Posts";
 import { NavLink, Route, Routes } from "react-router";
+import AddUser from "../Components/AddUser";
 
 const PersonalHook = () => {
 
@@ -26,8 +27,10 @@ const PersonalHook = () => {
                         {/* {page === "users" && <Users/>}
                             {page === "posts" && <Posts/>} */}
                         <Routes>
-                            <Route path="/users" element={<Users />} />
-                            <Route path="/posts" element={<Posts />} />
+                            <Route path="/users" element={<Users/>}>
+                                <Route path="add-user" element={<AddUser/>} />
+                            </Route>
+                            <Route path="/posts" element={<Posts/>} />
                         </Routes>
                     </div>
                 </div>
