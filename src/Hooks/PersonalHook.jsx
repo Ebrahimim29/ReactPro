@@ -3,13 +3,14 @@ import Users from "./Users";
 import Posts from "./Posts";
 import { NavLink, Route, Routes } from "react-router";
 import AddUser from "../Components/AddUser";
+import UserDetails from "./UserDetails";
 
 const PersonalHook = () => {
 
     // const [page, setPage] = useState("users");
 
     return (
-        <div className="h-auto bg-gradient-to-br from-blue-200 to-indigo-200 p-6">
+        <div className="h-auto bg-gradient from-blue-200 to-indigo-200 p-6">
             <div className="max-w-4xl mx-auto bg-gray-500 rounded shadow-md overflow-hidden">
                 <div className="p-6">
                     <h1 className="text-3xl font-bold text-center text-green-600 mb-6">Personal Hook</h1>
@@ -28,7 +29,8 @@ const PersonalHook = () => {
                             {page === "posts" && <Posts/>} */}
                         <Routes>
                             <Route path="/users" element={<Users/>}>
-                                <Route path="add-user" element={<AddUser/>} />
+                                <Route path="add-user" element={<AddUser/>}/>
+                                <Route path=":userId" element={<UserDetails/>}/>
                             </Route>
                             <Route path="/posts" element={<Posts/>} />
                         </Routes>
