@@ -30,7 +30,7 @@ const PersonalHook = () => {
                         <Routes>
                             <Route path="/users" element={<Users/>}>
                                 <Route path="add-user" element={<AddUser/>}/>
-                                <Route path=":userId" element={<UserDetails/>}/>
+                                <Route path="user-details/:userId" element={<UserDetails/>}/>
                             </Route>
                             <Route path="/posts" element={<Posts/>} />
                         </Routes>
