@@ -32,7 +32,7 @@ const UserDetails = () => {
 
     if (loading)
         return (
-            <div className="flex justify-center items-center min-h-[300px]">
+            <div className="flex justify-center items-center min-h-[300]">
                 <span className="text-blue-600 text-lg font-medium">
                     در حال دریافت اطلاعات کاربر....
                 </span>
