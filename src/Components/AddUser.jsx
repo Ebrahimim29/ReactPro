@@ -1,4 +1,9 @@
+import { useNavigate } from "react-router";
+
 const AddUser = () => {
+
+    const navigate = useNavigate();
+
     return (
         <div className="fixed w-full h-auto left-0 top-0 z-20 bg-black/50 justify-center items-center">
             <div className="bg-white w-1/3 py-5 rounded-2xl shadow">
@@ -17,9 +22,14 @@ const AddUser = () => {
                 ">افزودن کاربر</button>
                 </form>
                 <div className="flex justify-end px-10">
-                    <Link to={"/users"} className="bg-emerald-500 text-white rounded py-1 px-2 no-underline">
+                    {/* <Link to={"/users"} className="bg-emerald-500 text-white rounded py-1 px-2 no-underline">
                         بازگشت
-                    </Link>
+                    </Link> */}
+                    <button 
+                    onClick={()=>navigate(-1)}
+                    className="bg-amber-500 text-white rounded py-1 px-2 no-underline">
+                        بازگشت
+                    </button>
                 </div>
             </div>
         </div>

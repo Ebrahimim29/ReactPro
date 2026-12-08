@@ -1,7 +1,7 @@
 // import { useState } from "react";
 import Users from "./Users";
 import Posts from "./Posts";
-import { NavLink, Route, Routes, useNavigate } from "react-router";
+import { Navigate, NavLink, Route, Routes, useNavigate } from "react-router";
 import AddUser from "../Components/AddUser";
 import UserDetails from "./UserDetails";
 
@@ -13,11 +13,14 @@ const PersonalHook = () => {
 
     const handleSomeAction = () => {
         //Do SomeThing...
-        navigate("/posts")
+        navigate("/users")
     }
+
+    const gotoPostsPage = false
 
     return (
         <div className="h-auto bg-gradient from-blue-200 to-indigo-200 p-6">
+            {gotoPostsPage ? (<Navigate to={"/posts"}/>) : null}
             <div className="max-w-4xl mx-auto bg-gray-500 rounded shadow-md overflow-hidden">
                 <div className="p-6">
                     <h1 className="text-3xl font-bold text-center text-green-600 mb-6">Personal Hook</h1>
@@ -53,5 +56,5 @@ const PersonalHook = () => {
         </div>
     );
 };
-// بخش 6 قسمت 7 دقیقه 4:10
+
 export default PersonalHook;
