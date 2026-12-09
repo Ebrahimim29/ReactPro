@@ -4,6 +4,7 @@ import Posts from "./Posts";
 import { Navigate, NavLink, Route, Routes, useNavigate } from "react-router";
 import AddUser from "../Components/AddUser";
 import UserDetails from "./UserDetails";
+import Page404 from "../Components/Page404";
 
 const PersonalHook = () => {
 
@@ -49,6 +50,8 @@ const PersonalHook = () => {
                                 <Route path="user-details/:userId" element={<UserDetails/>}/>
                             </Route>
                             <Route path="/posts" element={<Posts/>} />
+                            <Route path="/" element={<Navigate to={"/users"}/>}/>
+                            <Route path="*" element={<Page404/>}/>
                         </Routes>
                     </div>
                 </div>
